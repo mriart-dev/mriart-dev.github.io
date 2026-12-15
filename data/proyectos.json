@@ -91,7 +91,8 @@
       "img/proyecto-engranajes/eje-entrada.webp",
       "img/proyecto-engranajes/ensamble.webp",
       "img/proyecto-engranajes/eje-intermedio.webp",
-      "img/proyecto-engranajes/eje-salida.webp"
+      "img/proyecto-engranajes/eje-salida.webp",
+      "img/proyecto-engranajes/nx-tensiones-solido-eje-intermedio.webp"
     ],
     "documento": "docs/proyecto-engranajes.pdf",
     "mostrar_documento": true
