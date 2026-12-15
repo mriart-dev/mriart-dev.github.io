@@ -76,7 +76,7 @@
     "id": "proyecto-engranajes",
     "titulo": "Proyecto Engranajes",
     "resumen": "Diseño de una caja reductora de dos etapas para una unidad compresora de 30 kW. Planos del ensamble y de los tres ejes.",
-    "descripcion": "Diseño de una transmisión para acoplar un motor diésel a una unidad compresora móvil. El estudio incluye el dimensionamiento de engranajes y ejes, la verificación según AGMA y la selección de rodamientos.\n\nLos planos técnicos del ensamble y de los ejes de entrada, intermedio y de salida abren el informe. El cálculo se complementó con modelos de viga y un análisis tridimensional del eje intermedio en Siemens NX.",
+    "descripcion": "Diseño de una transmisión para acoplar un motor diésel a una unidad compresora móvil. El estudio incluye el dimensionamiento de engranajes y ejes, la verificación según AGMA y la selección de rodamientos.\n\nLa galería reúne el plano de conjunto y los planos acotados de los ejes de entrada, intermedio y de salida. El cálculo se complementó con modelos de viga y un análisis tridimensional del eje intermedio en Siemens NX.",
     "herramientas": [
       "Planos técnicos",
       "Siemens NX",
@@ -86,10 +86,10 @@
     ],
     "area": "Diseño de transmisiones",
     "contexto": "Diseño Mecánico IV · ITBA · 2026 · Manuel Riart y Francisco García Villanueva",
-    "portada": "img/proyecto-engranajes/ensamble.webp",
+    "portada": "img/proyecto-engranajes/eje-entrada.webp",
     "imagenes": [
-      "img/proyecto-engranajes/ensamble.webp",
       "img/proyecto-engranajes/eje-entrada.webp",
+      "img/proyecto-engranajes/ensamble.webp",
       "img/proyecto-engranajes/eje-intermedio.webp",
       "img/proyecto-engranajes/eje-salida.webp"
     ],
@@ -130,10 +130,10 @@
     ],
     "area": "Diseño de mecanismos",
     "contexto": "Diseño Mecánico IV · ITBA · 2026 · Manuel Riart y Francisco García Villanueva",
-    "portada": "img/proyecto-levas/perfil-leva.webp",
+    "portada": "img/proyecto-levas/velocidad-aceleracion.webp",
     "imagenes": [
-      "img/proyecto-levas/perfil-leva.webp",
-      "img/proyecto-levas/curvas-cinematicas.webp"
+      "img/proyecto-levas/velocidad-aceleracion.webp",
+      "img/proyecto-levas/perfil-leva.webp"
     ],
     "documento": "docs/proyecto-levas.pdf",
     "mostrar_documento": true
