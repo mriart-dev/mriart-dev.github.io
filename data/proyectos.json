@@ -112,8 +112,7 @@
     "portada": "img/proyecto-mecanismos/tensiones-von-mises.webp",
     "imagenes": [
       "img/proyecto-mecanismos/tensiones-von-mises.webp",
-      "img/proyecto-mecanismos/desplazamientos.webp",
-      "img/proyecto-mecanismos/conjunto.webp"
+      "img/proyecto-mecanismos/desplazamientos.webp"
     ],
     "documento": "docs/proyecto-mecanismos.pdf",
     "mostrar_documento": true
