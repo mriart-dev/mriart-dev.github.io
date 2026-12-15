@@ -73,6 +73,72 @@
     ]
   },
   {
+    "id": "proyecto-engranajes",
+    "titulo": "Proyecto Engranajes",
+    "resumen": "Diseño de una caja reductora de dos etapas para una unidad compresora de 30 kW. Planos del ensamble y de los tres ejes.",
+    "descripcion": "Diseño de una transmisión para acoplar un motor diésel a una unidad compresora móvil. El estudio incluye el dimensionamiento de engranajes y ejes, la verificación según AGMA y la selección de rodamientos.\n\nLos planos técnicos del ensamble y de los ejes de entrada, intermedio y de salida abren el informe. El cálculo se complementó con modelos de viga y un análisis tridimensional del eje intermedio en Siemens NX.",
+    "herramientas": [
+      "Planos técnicos",
+      "Siemens NX",
+      "MATLAB",
+      "AGMA",
+      "Análisis por elementos finitos"
+    ],
+    "area": "Diseño de transmisiones",
+    "contexto": "Diseño Mecánico IV · ITBA · 2026 · Manuel Riart y Francisco García Villanueva",
+    "portada": "img/proyecto-engranajes/ensamble.webp",
+    "imagenes": [
+      "img/proyecto-engranajes/ensamble.webp",
+      "img/proyecto-engranajes/eje-entrada.webp",
+      "img/proyecto-engranajes/eje-intermedio.webp",
+      "img/proyecto-engranajes/eje-salida.webp"
+    ],
+    "documento": "docs/proyecto-engranajes.pdf",
+    "mostrar_documento": true
+  },
+  {
+    "id": "proyecto-mecanismos",
+    "titulo": "Proyecto Mecanismos",
+    "resumen": "Dimensionamiento del mecanismo articulado que acciona la cuchara de una retroexcavadora, con análisis de tensiones del eslabón principal.",
+    "descripcion": "Dimensionamiento de los eslabones, pernos y bujes del mecanismo que acciona la cuchara de una retroexcavadora. El trabajo combina simulación multicuerpo, verificaciones analíticas y selección del actuador hidráulico.\n\nLa imagen de portada muestra las tensiones equivalentes de von Mises obtenidas en el análisis por elementos finitos del eslabón 1. El informe también presenta los desplazamientos del modelo.",
+    "herramientas": [
+      "Siemens NX",
+      "Análisis por elementos finitos",
+      "Simulación multicuerpo",
+      "Cálculo analítico"
+    ],
+    "area": "Diseño y análisis estructural",
+    "contexto": "Diseño Mecánico IV · ITBA · 2026 · Manuel Riart y Francisco García Villanueva",
+    "portada": "img/proyecto-mecanismos/tensiones-von-mises.webp",
+    "imagenes": [
+      "img/proyecto-mecanismos/tensiones-von-mises.webp",
+      "img/proyecto-mecanismos/desplazamientos.webp",
+      "img/proyecto-mecanismos/conjunto.webp"
+    ],
+    "documento": "docs/proyecto-mecanismos.pdf",
+    "mostrar_documento": true
+  },
+  {
+    "id": "proyecto-levas",
+    "titulo": "Proyecto Levas",
+    "resumen": "Diseño de una leva radial con seguidor plano traslatorio y velocidad constante durante el avance.",
+    "descripcion": "Definición del perfil de una leva radial para un seguidor plano traslatorio. Se diseñó un tramo de avance a velocidad constante y un retorno polinómico, y se analizaron las curvas de desplazamiento, velocidad, aceleración y jerk.\n\nEl informe incluye el análisis de la fuerza de contacto, el torque de entrada y el dimensionamiento del ancho de leva y seguidor a partir del contacto hertziano y la fatiga superficial.",
+    "herramientas": [
+      "Cinemática de levas",
+      "Diseño de mecanismos",
+      "Contacto hertziano"
+    ],
+    "area": "Diseño de mecanismos",
+    "contexto": "Diseño Mecánico IV · ITBA · 2026 · Manuel Riart y Francisco García Villanueva",
+    "portada": "img/proyecto-levas/perfil-leva.webp",
+    "imagenes": [
+      "img/proyecto-levas/perfil-leva.webp",
+      "img/proyecto-levas/curvas-cinematicas.webp"
+    ],
+    "documento": "docs/proyecto-levas.pdf",
+    "mostrar_documento": true
+  },
+  {
     "id": "baja-bug",
     "titulo": "Baja Bug — Chasis tubular",
     "resumen": "Diseño 3D del chasis tubular de un vehículo off-road biplaza e integración de sus componentes principales.",
