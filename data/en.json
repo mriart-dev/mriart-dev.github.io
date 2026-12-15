@@ -81,6 +81,45 @@
     "cv": "cv-en.pdf"
   },
   "proyectos": {
+    "proyecto-engranajes": {
+      "titulo": "Gearbox Design",
+      "resumen": "Two-stage reduction gearbox for a 30 kW mobile compressor. Assembly and shaft drawings.",
+      "descripcion": "Design of a transmission coupling a diesel engine to a mobile compressor. The study covers gear and shaft sizing, AGMA checks and bearing selection.\n\nThe report opens with the assembly drawing and the input, intermediate and output shaft drawings. The calculations were supplemented with beam models and a three-dimensional analysis of the intermediate shaft in Siemens NX.",
+      "herramientas": [
+        "Engineering drawings",
+        "Siemens NX",
+        "MATLAB",
+        "AGMA",
+        "Finite element analysis"
+      ],
+      "area": "Transmission design",
+      "contexto": "Mechanical Design IV · ITBA · 2026 · Manuel Riart and Francisco García Villanueva"
+    },
+    "proyecto-mecanismos": {
+      "titulo": "Linkage Design",
+      "resumen": "Sizing of the linkage that actuates a backhoe bucket, including stress analysis of the main link.",
+      "descripcion": "Sizing of the links, pins and bushings in a backhoe bucket mechanism. The study combines multibody simulation, analytical checks and hydraulic actuator selection.\n\nThe cover shows the von Mises stress distribution from the finite element analysis of link 1. The report also presents the model’s displacements.",
+      "herramientas": [
+        "Siemens NX",
+        "Finite element analysis",
+        "Multibody simulation",
+        "Analytical calculations"
+      ],
+      "area": "Mechanical design and structural analysis",
+      "contexto": "Mechanical Design IV · ITBA · 2026 · Manuel Riart and Francisco García Villanueva"
+    },
+    "proyecto-levas": {
+      "titulo": "Cam Design",
+      "resumen": "Design of a radial cam with a translating flat-faced follower and constant velocity during the rise.",
+      "descripcion": "Profile design for a radial cam with a translating flat-faced follower. The motion law combines a constant-velocity rise and a polynomial return. Displacement, velocity, acceleration and jerk were evaluated.\n\nThe report covers contact force, input torque and cam and follower width sizing based on Hertzian contact and surface fatigue.",
+      "herramientas": [
+        "Cam kinematics",
+        "Mechanism design",
+        "Hertzian contact"
+      ],
+      "area": "Mechanism design",
+      "contexto": "Mechanical Design IV · ITBA · 2026 · Manuel Riart and Francisco García Villanueva"
+    },
     "baja-bug": {
       "titulo": "Baja Bug — Tubular chassis",
       "resumen": "3D design of the tubular chassis of a two-seat off-road vehicle and integration of its main components.",
