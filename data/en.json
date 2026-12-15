@@ -84,7 +84,7 @@
     "proyecto-engranajes": {
       "titulo": "Gearbox Design",
       "resumen": "Two-stage reduction gearbox for a 30 kW mobile compressor. Assembly and shaft drawings.",
-      "descripcion": "Design of a transmission coupling a diesel engine to a mobile compressor. The study covers gear and shaft sizing, AGMA checks and bearing selection.\n\nThe report opens with the assembly drawing and the input, intermediate and output shaft drawings. The calculations were supplemented with beam models and a three-dimensional analysis of the intermediate shaft in Siemens NX.",
+      "descripcion": "Design of a transmission coupling a diesel engine to a mobile compressor. The study covers gear and shaft sizing, AGMA checks and bearing selection.\n\nThe gallery contains the assembly drawing and the dimensioned drawings of the input, intermediate and output shafts. The calculations were supplemented with beam models and a three-dimensional analysis of the intermediate shaft in Siemens NX.",
       "herramientas": [
         "Engineering drawings",
         "Siemens NX",
