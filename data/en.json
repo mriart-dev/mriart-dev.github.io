@@ -84,7 +84,7 @@
     "proyecto-final-fsae": {
       "titulo": "Final project — ITBA Electric Formula SAE",
       "resumen": "Design of the EMRAX 188 motor mounts and belt drive for the FSAEE 2022, with CATIA modeling and finite element analysis.",
-      "descripcion": "We are developing the motor mounts and belt drive for the 2022 ITBA electric Formula SAE car. The project covers sizing, vehicle integration and preparation for manufacturing.\n\nMy work focuses on adapting the mounts to the chassis, calculating belt loads and studying stress distributions through finite element analysis. I also work on CATIA part and assembly modeling and on sizing the belt drive.\n\nThe gallery shows the complete car assembly and a close-up of the transmission in CATIA. The von Mises stress plots cover the sheet-steel mount, the original aluminum design and the V2 aluminum design. These are preliminary simulation results, with each plot showing its scale in MPa.",
+      "descripcion": "We are developing the motor mounts and belt drive for the 2022 ITBA electric Formula SAE car. The project covers sizing, vehicle integration and preparation for manufacturing.\n\nMy work focuses on adapting the mounts to the chassis, calculating belt loads and studying stress distributions through finite element analysis. I also work on CATIA part and assembly modeling and on sizing the belt drive.\n\nThe gallery shows an isometric view of the rear assembly and a close-up of the transmission in CATIA. The von Mises stress plots cover the sheet-steel mount, the original aluminum design and the V2 aluminum design. These are preliminary simulation results, with each plot showing its scale in MPa.",
       "herramientas": [
         "CATIA V5",
         "Siemens NX / Simcenter",
