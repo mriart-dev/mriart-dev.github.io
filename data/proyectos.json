@@ -3,7 +3,7 @@
     "id": "proyecto-final-fsae",
     "titulo": "Proyecto final — Fórmula SAE Eléctrico ITBA",
     "resumen": "Diseño de los soportes del motor EMRAX 188 y de la transmisión por correa del FSAEE 2022, con modelado en CATIA y análisis por elementos finitos.",
-    "descripcion": "Estamos desarrollando los soportes de motor y la transmisión por correa para adaptar el conjunto al Fórmula SAE Eléctrico ITBA 2022. El proyecto abarca el dimensionamiento, la integración en el auto y la preparación para fabricar las piezas.\n\nMi trabajo se centra en adaptar los soportes al chasis, calcular las cargas que transmite la correa y estudiar cómo se distribuyen las tensiones mediante análisis por elementos finitos. También trabajo en el modelado de las piezas y su montaje en CATIA, y en el dimensionamiento de la transmisión.\n\nLa galería muestra una vista isométrica del tren trasero y un detalle de la transmisión en CATIA. Los mapas de von Mises corresponden al soporte de chapa de acero, al diseño original de aluminio y a la revisión V2 de aluminio. Son resultados preliminares de simulación y cada mapa incluye su escala en MPa.",
+    "descripcion": "Estamos desarrollando los soportes de motor y la transmisión por correa para adaptar el conjunto al Fórmula SAE Eléctrico ITBA 2022. El proyecto abarca el dimensionamiento, la integración en el auto y la preparación para fabricar las piezas.\n\nMi trabajo se centra en adaptar los soportes al chasis, calcular las cargas que transmite la correa y estudiar cómo se distribuyen las tensiones mediante análisis por elementos finitos. También trabajo en el modelado de las piezas y su montaje en CATIA, y en el dimensionamiento de la transmisión.\n\nLa galería abre con un detalle de la transmisión y una vista isométrica del tren trasero en CATIA. Los mapas de von Mises corresponden al soporte de chapa de acero, al diseño original de aluminio y a la revisión V2 de aluminio. Son resultados preliminares de simulación y cada mapa incluye su escala en MPa.",
     "herramientas": [
       "CATIA V5",
       "Siemens NX / Simcenter",
@@ -13,10 +13,10 @@
     ],
     "area": "Diseño mecánico automotriz",
     "contexto": "Proyecto final de Ingeniería Mecánica · ITBA · En curso",
-    "portada": "img/proyecto-final-fsae/catia-tren-trasero.webp",
+    "portada": "img/proyecto-final-fsae/catia-transmision-hd.webp",
     "imagenes": [
+      "img/proyecto-final-fsae/catia-transmision-hd.webp",
       "img/proyecto-final-fsae/catia-tren-trasero.webp",
-      "img/proyecto-final-fsae/catia-transmision.webp",
       "img/proyecto-final-fsae/tensiones-chapa-acero.webp",
       "img/proyecto-final-fsae/tensiones-aluminio-original.webp",
       "img/proyecto-final-fsae/tensiones-aluminio-v2.webp"
